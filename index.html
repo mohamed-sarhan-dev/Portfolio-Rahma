@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahma Al-Sharawi Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
+    body { background: #f5f5f5; color: #333; line-height: 1.6; }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeIn 1s forwards;
+    }
+    .fade-in.delay-1 { animation-delay: 0.2s; }
+    .fade-in.delay-2 { animation-delay: 0.4s; }
+    .fade-in.delay-3 { animation-delay: 0.6s; }
+    @keyframes fadeIn {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      background: linear-gradient(135deg, #0b3d91, #064080);
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+      position: relative;
+    }
+    header h1 { font-size: 3rem; margin-bottom: 10px; }
+    header p { font-size: 1.3rem; color: #d4d4d4; margin-bottom: 20px; }
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      object-fit: cover;
+      margin-top: 20px;
+    }
+
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+
+    h2 { text-align: center; margin-bottom: 40px; color: #0b3d91; }
+
+    .about { text-align: center; }
+    .about p { max-width: 750px; margin: auto; font-size: 1.1rem; color: #555; }
+    .strengths { margin-top: 20px; list-style: none; padding-left: 0; }
+    .strengths li { margin: 10px 0; color: #0b3d91; font-weight: 500; }
+
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+    .project { background: #fff; padding: 25px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; }
+    .project:hover { transform: translateY(-7px); box-shadow: 0 15px 30px rgba(0,0,0,0.15); }
+    .project h3 { color: #0b3d91; margin-bottom: 10px; }
+    .project p { color: #666; }
+
+    .contact { text-align: center; }
+    .contact a { display: inline-block; margin: 10px; padding: 14px 28px; border-radius: 7px; text-decoration: none; color: #fff; background: #0b3d91; transition: background 0.3s, transform 0.3s; }
+    .contact a:hover { background: #064080; transform: translateY(-3px); }
+
+    footer { text-align: center; padding: 20px; background: #0b3d91; color: #fff; }
+
+    @media (max-width: 600px){
+      header h1 { font-size: 2rem; }
+      header p { font-size: 1rem; }
+      .profile-pic { width: 120px; height: 120px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="fade-in">
+    <h1>Rahma Al-Sharawi</h1>
+    <p>Digital Marketing Specialist</p>
+    <img src="WhatsApp Image 2026-02-06 at 2.30.01 PM.jpeg" alt="Rahma Al-Sharawi" class="profile-pic">
+  </header>
+
+  <section class="about fade-in delay-1">
+    <h2>About Me</h2>
+    <p>I am Rahma Al-Sharawi, a specialist in digital marketing with experience in managing advertising campaigns on social media. I am proficient in analyzing marketing data and turning it into effective strategies. I have experience in creating engaging and influential marketing content on the target audience, capable of developing and implementing successful marketing plans to increase brand awareness and increase sales. My goal is to join a professional and suitable work environment that allows me to develop my skills and contribute to building strong and effective solutions.</p>
+    <ul class="strengths">
+      <li>Hard work and achieving goals</li>
+      <li>Teamwork and effective communication</li>
+      <li>Self-development and continuous learning</li>
+      <li>Dealing with challenges with confidence</li>
+      <li>Working under work pressure</li>
+    </ul>
+  </section>
+
+  <section class="projects fade-in delay-2">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Social Media Campaign</h3>
+        <p>Managed a Facebook and Instagram ad campaign that increased engagement by 40% in one month.</p>
+      </div>
+      <div class="project">
+        <h3>Content Marketing Strategy</h3>
+        <p>Developed a content plan for a startup that improved brand awareness and user interaction.</p>
+      </div>
+      <div class="project">
+        <h3>Marketing Analytics</h3>
+        <p>Analyzed marketing data to optimize advertising campaigns and improve ROI.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact fade-in delay-3">
+    <h2>Contact Me</h2>
+    <a href="https://wa.me/01018978594">WhatsApp</a>
+    <p>Address: Menouf, Menoufia</p>    
+
+  </section>
+
+  <footer>
+    &copy; 2026 Rahma Al-Sharawi. All rights reserved.
+  </footer>
+
+</body>
+</html>
